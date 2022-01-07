@@ -1,5 +1,5 @@
 ## Overview
-![Database Overview](https://github.com/ntseng/aa-solo-react-project/blob/live/assets/images/Evernote%20Clone.png)
+![Database Overview](https://github.com/ntseng/aa-solo-react-project/blob/live/assets/images/db-schema.png)
 
 ## Individual Tables
 Here are the individual database tables and what their rows represent:
