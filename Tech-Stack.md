@@ -11,6 +11,7 @@ The following libraries/modules were also used in this project:
 * redux
   * redux-thunk
   * redux-logger
+* tiptap (rich text editor)
 
 ## Backend
 * bcryptjs
